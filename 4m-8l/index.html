@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <div class="container">
+        <h1>Менеджер Пользователей</h1>
+
+        <div class="top-bar">
+            <button id="loadBtn">Загрузить данные</button>
+            <input type="text" id="search" placeholder="Поиск пользователей..." />
+        </div>
+
+        <div id="message"></div>
+
+        <div id="list" class="list"></div>
+
+        <h2>Добавить пользователя</h2>
+
+        <form id="form">
+            <input type="text" id="name" placeholder="Имя" />
+            <input type="text" id="email" placeholder="Email" />
+            <input type="text" id="phone" placeholder="Телефон" />
+            <input type="text" id="company" placeholder="Компания" />
+            <input type="text" id="image" placeholder="Ссылка на фото" />
+            <input type="password" id="password" placeholder="Пароль" />
+            <button type="submit">Добавить</button>
+        </form>
+    </div>
+
+    <script src="./main.js"></script>
+
+</body>
+
+</html>
